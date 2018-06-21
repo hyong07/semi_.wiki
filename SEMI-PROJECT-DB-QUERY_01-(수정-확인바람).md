@@ -1,6 +1,6 @@
 create table member (
 id varchar(20) primary key,
-pw carchar(20) not null,
+pw varchar(20) not null,
 name varchar(20) not null,
 phone varchar(20) not null,
 email varchar(50) not null,
